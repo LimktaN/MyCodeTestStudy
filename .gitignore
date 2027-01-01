@@ -1,39 +1,146 @@
-### Python
+# ==============================
+# OS: macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
 
-# Virtual Environments
-.venv/
-venv/
-ENV/
-env/
-bin/
-lib/
-include/
+# ==============================
+# OS: Windows
+# ==============================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# ==============================
+# OS: Linux
+# ==============================
+*~
+.directory
+.Trash-*
+.nfs*
+.fuse_hidden*
 
 
-# Byte-compiled / optimized / DLL objects
+# ==============================
+# Editor: VS Code
+# ==============================
+# 개인 설정은 제외하고, 공유할 만한 설정 파일만 남김
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.code-workspace
+.history/
+.vscode-test
+
+# WakaTime 프로젝트 설정
+.wakatime-project
+
+# Vim 등 임시 파일
+*.swp
+*.swo
+
+
+# ==============================
+# C  (github/gitignore: C.gitignore)
+# ==============================
+# 빌드 의존성 파일
+*.d
+
+# 오브젝트 파일
+*.o
+*.ko
+*.obj
+*.elf
+
+# 링커 출력
+*.ilk
+*.map
+*.exp
+
+# 미리 컴파일된 헤더
+*.gch
+*.pch
+
+# 라이브러리
+*.lib
+*.a
+*.la
+*.lo
+
+# 공유 라이브러리
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 실행 파일
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# 디버그 파일
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# 커널 모듈 빌드 결과물
+# 원본 템플릿의 *.mod* 와 *.cmd 는 CSS 모듈(*.module.css)과
+# 윈도우 배치 파일(*.cmd)까지 무시해 버려서 범위를 좁힘
+*.mod
+*.mod.c
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CMakeUserPresets.json
+
+
+# ==============================
+# Python 3  (github/gitignore: Python.gitignore)
+# ==============================
+# 바이트코드·캐시
 __pycache__/
 *.py[cod]
 *$py.class
 
-# C extensions
-*.so
-
-
-# Environments and secret keys
-.env
-.env.local
-.env.*
-*.secret
-secrets.json
-
-
-# Distribution / packaging
+# 빌드·패키징
+build/
 develop-eggs/
 dist/
 downloads/
 eggs/
 .eggs/
-lib64/
 parts/
 sdist/
 var/
@@ -44,17 +151,168 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# Pytest / Coverage / QA
-.pytest_cache/
-.htmlcov/
+# PyInstaller
+*.manifest
+*.spec
+
+# 설치 로그
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 테스트·커버리지 (pytest 등)
 htmlcov/
 .tox/
-.nosexy/
+.nox/
 .coverage
 .coverage.*
+.cache
 nosetests.xml
 coverage.xml
 *.cover
+*.py.cover
 .hypothesis/
-.ruff_cache/
+.pytest_cache/
+cover/
+
+# 번역 파일
+*.mo
+*.pot
+
+# 문서 빌드 (Sphinx, MkDocs)
+docs/_build/
+/site
+
+# Jupyter Notebook / IPython
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# 가상환경
+.venv
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pixi/
+
+# 파이썬 버전·패키지 관리 도구
+# (lock 파일은 협업 시 커밋을 권장하므로 제외하지 않음)
+.pdm-python
+.pdm-build/
+
+# 타입 체커·린터 캐시
 .mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Cython 디버그
+cython_debug/
+
+# 비밀 정보
+.envrc
+.pypirc
+
+
+# ==============================
+# JavaScript / Node  (github/gitignore: Node.gitignore)
+# ==============================
+# 로그
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Node 진단 리포트
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# 런타임 데이터
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# 테스트 커버리지
+lib-cov
+coverage
+*.lcov
+.nyc_output
+
+# 의존성 폴더
+node_modules/
+jspm_packages/
+web_modules/
+bower_components
+
+# 패키지 매니저 캐시
+.npm
+.pnpm-store/
+.yarn-integrity
+*.tgz
+
+# Yarn (공유가 필요한 폴더는 남김)
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# 빌드 결과물
+out
+.next
+.nuxt
+.output
+.vuepress/dist
+.svelte-kit/
+.astro/
+.docusaurus
+.serverless/
+
+# 도구 캐시
+.parcel-cache
+.eslintcache
+.stylelintcache
+.turbo
+.vite/
+.temp
+.fusebox/
+.dynamodb/
+.firebase/
+.tern-port
+
+# Playwright 테스트 결과
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+
+# ==============================
+# CSS / Sass  (github/gitignore: Sass.gitignore)
+# ==============================
+.sass-cache/
+*.css.map
+*.sass.map
+*.scss.map
+
+
+# ==============================
+# 환경 변수·비밀 정보 (절대 업로드 금지)
+# ==============================
+.env
+.env.*
+!.env.example
+
+
+# ==============================
+# 기타 임시 파일
+# ==============================
+*.tmp
+*.bak
